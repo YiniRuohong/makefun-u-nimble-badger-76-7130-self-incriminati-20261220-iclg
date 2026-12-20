@@ -1,3 +1,3 @@
-// The entry itself: one bug-report subject line, reporter unmistakably at fault.
+/** The entry text: one bug-report subject line, reporter self-incriminated. */
 export const SENTENCE =
-  'Bug: "Are you sure?" did not stop me, and I was not sure';
+  "Wrong password error every time I type the wrong password, and honestly it feels personal.";

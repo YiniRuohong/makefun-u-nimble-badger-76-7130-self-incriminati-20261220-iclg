@@ -1,1 +1,1 @@
-Bug: "Are you sure?" did not stop me, and I was not sure
+Wrong password error every time I type the wrong password, and honestly it feels personal.
